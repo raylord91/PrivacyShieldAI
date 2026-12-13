@@ -1,0 +1,413 @@
+<resources>
+    <!-- App & Navigation -->
+    <string name="app_name">PrivacyShield AI</string>
+    <string name="share_anonymize_label">Anonymize with PrivacyShield</string>
+    <string name="overlay_channel_name">PrivacyShield Quick Overlay</string>
+    <string name="overlay_channel_desc">Floating control for offline anonymization and clipboard hygiene</string>
+    <string name="overlay_notification_title">PrivacyShield AI active</string>
+    <string name="overlay_notification_text">Offline quick bubble ready to anonymize or clear clipboard.</string>
+    <string name="tab_workspace">Workspace</string>
+    <string name="tab_history">History</string>
+    <string name="tab_rules">Rules</string>
+    <string name="tab_config">Config</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_update">Update</string>
+    <string name="action_open">Open</string>
+    <string name="action_export">Export</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_send">Send</string>
+
+    <!-- Categories -->
+    <string name="cat_persona_short">PER</string>
+    <string name="cat_persona_ext">Person</string>
+    <string name="cat_nome_short">FNM</string>
+    <string name="cat_nome_ext">First Name</string>
+    <string name="cat_cognome_short">LNM</string>
+    <string name="cat_cognome_ext">Last Name</string>
+    <string name="cat_cf_short">TAX</string>
+    <string name="cat_cf_ext">Italian Tax Code</string>
+    <string name="cat_piva_short">VAT</string>
+    <string name="cat_piva_ext">VAT Number</string>
+    <string name="cat_iban_short">IBAN</string>
+    <string name="cat_iban_ext">Bank IBAN</string>
+    <string name="cat_email_short">MAIL</string>
+    <string name="cat_email_ext">Email Address</string>
+    <string name="cat_tel_short">TEL</string>
+    <string name="cat_tel_ext">Phone Number</string>
+    <string name="cat_ipv4_short">IPv4</string>
+    <string name="cat_ipv4_ext">IPv4 Address</string>
+    <string name="cat_token_short">KEY</string>
+    <string name="cat_token_ext">API Key / Token</string>
+    <string name="cat_data_short">DATE</string>
+    <string name="cat_data_ext">Date / Deadline</string>
+    <string name="cat_importo_short">AMT</string>
+    <string name="cat_importo_ext">Monetary Amount</string>
+    <string name="cat_azienda_short">ORG</string>
+    <string name="cat_azienda_ext">Company / Entity</string>
+    <string name="cat_indirizzo_short">ADDR</string>
+    <string name="cat_indirizzo_ext">Physical Address</string>
+    <string name="cat_ruolo_short">ROLE</string>
+    <string name="cat_ruolo_ext">Role / Position</string>
+    <string name="cat_custom_short">TAG</string>
+    <string name="cat_custom_ext">Custom Term</string>
+
+    <!-- Presets & Modes -->
+    <string name="preset_leggero_label">Light</string>
+    <string name="preset_leggero_desc">Technical and financial identifiers only (Tax ID, VAT, IBAN, Email, Phone, IP, Token)</string>
+    <string name="preset_standard_label">Standard</string>
+    <string name="preset_standard_desc">Technical/financial + People, Companies/Entities, and Roles</string>
+    <string name="preset_massimo_label">Maximum (GDPR)</string>
+    <string name="preset_massimo_desc">All categories + optional consistent Date Shifting</string>
+    <string name="preset_custom_label">Custom</string>
+    <string name="preset_custom_desc">Custom categories configured in Rules</string>
+
+    <string name="source_manual">Manual</string>
+    <string name="source_blacklist">Blacklist</string>
+    <string name="source_deterministic">Deterministic</string>
+    <string name="source_slm_ner">SLM / NER</string>
+
+    <string name="font_compact">Compact</string>
+    <string name="font_standard">Standard</string>
+    <string name="font_large">Large</string>
+
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+
+    <string name="score_basso">Low</string>
+    <string name="score_moderato">Moderate</string>
+    <string name="score_elevato">High</string>
+
+    <string name="mode_anonymize">Anonymize</string>
+    <string name="mode_rehydrate">Re-hydrate</string>
+    <string name="pane_input">Input</string>
+    <string name="pane_preview">Preview</string>
+
+    <!-- Biometric & PIN Keypad -->
+    <string name="biometric_prompt_title">Unlock PrivacyShield AI</string>
+    <string name="biometric_prompt_subtitle">Use biometrics to access encrypted sessions</string>
+    <string name="biometric_prompt_negative">Use PIN</string>
+    <string name="cd_biometric_unlock">Biometric unlock</string>
+    <string name="cd_backspace_digit">Delete digit</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step_counter">Step %1$d of 3</string>
+    <string name="onboarding_hero_cd">PrivacyShield AI Local-First illustration</string>
+    <string name="onboarding_subtitle">Privacy Notice, GDPR Art. 25 &amp; EU AI Act</string>
+    <string name="onboarding_card1_title">100% Offline &amp; Zero Cloud Egress</string>
+    <string name="onboarding_card1_body">This app declares no INTERNET permission. PII detection, OCR, image redaction, voice transcription, and encryption run exclusively on your device.</string>
+    <string name="onboarding_card2_title">Ephemeral RAM Sessions &amp; SQLCipher</string>
+    <string name="onboarding_card2_body">Saved dictionaries are encrypted with SQLCipher 4.x and Android Keystore. Disposable mode stays in volatile RAM with automatic self-destruction.</string>
+    <string name="onboarding_card3_title">Human Oversight (EU AI Act &amp; GDPR Art. 25)</string>
+    <string name="onboarding_card3_body">Interactive preview and Privacy Score let you review, edit, or supplement every mask before sharing text with third parties.</string>
+    <string name="onboarding_card4_title">Open Source License (MIT) &amp; Educational Project</string>
+    <string name="onboarding_card4_body">Educational project released under the MIT Open Source License. The software is provided \"as is\" without warranty: the author disclaims any liability for misuse, improper usage, or unverified data shared by the user.</string>
+    <string name="onboarding_accept_button">Accept and continue</string>
+    <string name="onboarding_pin_create_title">Create your 6-digit PIN</string>
+    <string name="onboarding_pin_confirm_title">Confirm your 6-digit PIN</string>
+    <string name="onboarding_pin_desc">The PIN protects local vault access using PBKDF2-HMAC-SHA256 with a random salt.</string>
+    <string name="onboarding_pin_mismatch">PINs do not match. Please try again.</string>
+    <string name="onboarding_pin_restart">Restart PIN entry</string>
+    <string name="onboarding_step3_title">Quick Unlock &amp; Overlay Bubble</string>
+    <string name="onboarding_step3_desc">Optionally enable biometric unlock and the floating quick bubble over other apps.</string>
+    <string name="onboarding_bio_title">Biometric Unlock</string>
+    <string name="onboarding_bio_available">Use fingerprint or face on unlock</string>
+    <string name="onboarding_bio_unavailable">Biometric sensor not configured on this device</string>
+    <string name="onboarding_overlay_title">Floating Overlay Bubble</string>
+    <string name="onboarding_overlay_desc">Anonymize or re-hydrate clipboard over ChatGPT, Claude, Gemini, or Email.</string>
+    <string name="onboarding_overlay_grant_btn">Grant draw-over-apps permission</string>
+    <string name="onboarding_enter_btn">Enter PrivacyShield AI</string>
+
+    <!-- LockScreen -->
+    <string name="lock_cd_vault">Vault Locked</string>
+    <string name="lock_title">PrivacyShield AI Locked</string>
+    <string name="lock_subtitle">Enter your 6-digit PIN or use biometrics to unlock the encrypted vault.</string>
+    <string name="lock_pin_error">Incorrect PIN. Try again.</string>
+    <string name="lock_emergency_wipe_btn">Destroy all local data</string>
+    <string name="lock_emergency_dialog_title_1">Emergency destruction</string>
+    <string name="lock_emergency_dialog_title_2">Irreversible confirmation</string>
+    <string name="lock_emergency_dialog_msg_1">This action permanently deletes the SQLCipher encrypted database, all sessions, global rules, Audit Log, PIN, and Keystore keys.</string>
+    <string name="lock_emergency_dialog_msg_2">Are you sure? All local data will be irreversibly erased and the app will reset to initial setup.</string>
+    <string name="lock_emergency_confirm_btn">Destroy everything now</string>
+
+    <!-- Workspace -->
+    <string name="workspace_no_active_session">Offline • No active session</string>
+    <string name="workspace_new_session_btn">New</string>
+    <string name="workspace_cd_lock">Lock app now</string>
+    <string name="workspace_autowipe_banner">Clipboard auto-wipe in %1$ds</string>
+    <string name="workspace_wipe_now_btn">Clear now</string>
+    <string name="workspace_ephemeral_title">Ephemeral Mode (RAM Only)</string>
+    <string name="workspace_ephemeral_countdown">Self-destruct in %1$dm %2$ds</string>
+    <string name="workspace_ephemeral_ttl_info">TTL %1$dm • Never saved to DB/Log</string>
+    <string name="workspace_cd_destroy_ephemeral">Destroy ephemeral session now</string>
+    <string name="workspace_chip_paste">Paste</string>
+    <string name="workspace_chip_import">Import File</string>
+    <string name="workspace_chip_ocr">OCR &amp; Redact</string>
+    <string name="workspace_chip_voice">Voice Note</string>
+    <string name="workspace_input_label">Text to anonymize (100% local processing)</string>
+    <string name="workspace_input_placeholder">Paste text, import a .docx/.pdf/.txt/.md file, or use OCR / Voice Note...</string>
+    <string name="workspace_anonymize_btn">Anonymize Offline</string>
+    <string name="workspace_empty_preview_title">No preview generated</string>
+    <string name="workspace_empty_preview_desc">Enter text in the Input tab and tap Anonymize Offline.</string>
+    <string name="workspace_privacy_score_fmt">Privacy Score: %1$d/100 (%2$s)</string>
+    <string name="workspace_engine_slm">SLM + NER</string>
+    <string name="workspace_engine_det">Deterministic + NER</string>
+    <string name="workspace_tags_header">Detected tags (%1$d) — tap to edit</string>
+    <string name="workspace_manual_tag_btn">Manual tag</string>
+    <string name="workspace_ctx_footer_toggle">Include marker %1$s</string>
+    <string name="workspace_copy_secure_btn">Secure Copy</string>
+    <string name="workspace_export_txt">Export .txt</string>
+    <string name="workspace_export_docx">Export .docx</string>
+    <string name="workspace_export_pdf">Export formatted .pdf</string>
+    <string name="workspace_rehydrate_paste_chip">Paste LLM response</string>
+    <string name="workspace_rehydrate_input_label">LLM response with tags or #CTX:XXXX</string>
+    <string name="workspace_rehydrate_placeholder">Paste the LLM reply: matching session is detected automatically...</string>
+    <string name="workspace_rehydrate_session_fmt">Session: %1$s</string>
+    <string name="workspace_rehydrate_none">No match</string>
+    <string name="workspace_rehydrate_counts_fmt">Restored: %1$d • Unknown tags: %2$d</string>
+    <string name="workspace_copy_rehydrated_btn">Copy Re-hydrated</string>
+    <string name="workspace_pdf_short_btn">PDF</string>
+    <string name="workspace_clone_followup_btn">Clone dictionary for follow-up</string>
+    <string name="workspace_tag_editor_title">Edit %1$s</string>
+    <string name="workspace_tag_editor_value">Detected value: \"%1$s\"</string>
+    <string name="workspace_tag_editor_change_cat">Change category:</string>
+    <string name="workspace_tag_editor_merge_btn">Merge with another tag</string>
+    <string name="workspace_tag_editor_merge_into">Merge into %1$s (%2$s)</string>
+    <string name="workspace_tag_editor_whitelist_chk">Also add to global Whitelist</string>
+    <string name="workspace_tag_editor_restore_fp">Restore false positive</string>
+    <string name="workspace_manual_tag_title">Tag term manually</string>
+    <string name="workspace_manual_tag_term_label">Exact term to mask</string>
+    <string name="workspace_manual_tag_cat_label">Category:</string>
+    <string name="workspace_manual_tag_apply_btn">Apply Tag</string>
+
+    <!-- Workspace ViewModel Messages -->
+    <string name="vm_ephemeral_session_default_title">Ephemeral Session</string>
+    <string name="vm_ephemeral_expired_msg">Ephemeral session expired and destroyed from RAM</string>
+    <string name="vm_ephemeral_destroyed_msg">Ephemeral session destroyed immediately</string>
+    <string name="vm_new_session_ready">New session ready</string>
+    <string name="vm_session_loaded">Loaded session %1$s</string>
+    <string name="vm_enter_text_hint">Enter or import text to anonymize</string>
+    <string name="vm_merged_tags">Merged %1$s → %2$s</string>
+    <string name="vm_copied_anonymized">Anonymized text copied (auto-wipe active)</string>
+    <string name="vm_copied_rehydrated">Re-hydrated text copied (auto-wipe active)</string>
+    <string name="vm_cloned_session">Dictionary cloned: %1$s</string>
+    <string name="vm_cloned_session_short">Session cloned: %1$s</string>
+    <string name="vm_imported_file">Imported %1$s</string>
+    <string name="vm_import_error">Import error: %1$s</string>
+    <string name="vm_exported_format">Exported %1$s locally</string>
+    <string name="vm_export_error">Export error: %1$s</string>
+    <string name="vm_ocr_luminance_fallback">Luminance band detection active</string>
+    <string name="vm_ocr_lines_detected">Offline OCR: %1$d lines detected</string>
+    <string name="vm_ocr_error">OCR error: %1$s</string>
+    <string name="vm_ocr_exported_pdf">Flat rasterized PDF exported</string>
+    <string name="vm_ocr_exported_png">EXIF-free PNG exported</string>
+    <string name="vm_default_session_title">Session</string>
+    <string name="vm_default_doc_title">PrivacyShield Document</string>
+    <string name="vm_voice_session_title">Voice Note</string>
+    <string name="vm_voice_preview_code">#CTX:VOICE</string>
+    <string name="vm_ocr_luminance_band_label">Detected text band (luminance)</string>
+    <string name="vm_ocr_manual_area_label">Manual area</string>
+
+    <!-- Privacy Score Warnings -->
+    <string name="warning_unmasked_tech">%1$d technical/financial identifiers not masked by the current preset.</string>
+    <string name="warning_unmasked_persons">Possible unmasked person names remaining (%1$d).</string>
+    <string name="warning_unmasked_address">Residual physical address visible: possible local re-identification.</string>
+    <string name="warning_quasi_org_role">Quasi-identifier: public/corporate role paired with local entity not fully masked.</string>
+    <string name="warning_quasi_date_amount">Quasi-identifier: residual dates and amounts/roles may enable temporal correlation.</string>
+    <string name="warning_unmasked_dates">Exact dates neither masked nor shifted (consider Maximum GDPR or Date Shifting).</string>
+    <string name="warning_unmasked_amounts">Unmasked monetary amounts.</string>
+
+    <!-- OCR Redaction Dialog -->
+    <string name="ocr_title">Offline OCR &amp; Visual Redaction</string>
+    <string name="ocr_cd_close">Close OCR</string>
+    <string name="ocr_loading">Running offline OCR analysis...</string>
+    <string name="ocr_instructions">Tap a box to toggle #000000 redaction or drag on the document to draw irreversible black bars.</string>
+    <string name="ocr_cd_image">Image loaded for OCR and redaction</string>
+    <string name="ocr_active_boxes">Active redaction areas: %1$d / %2$d</string>
+    <string name="ocr_export_png_btn">EXIF-Free PNG</string>
+    <string name="ocr_export_pdf_btn">Flat PDF</string>
+    <string name="ocr_send_workspace_btn">Anonymize OCR text in Workspace</string>
+
+    <!-- Voice Note Dialog -->
+    <string name="voice_title">Offline Voice Note -&gt; Anonymize</string>
+    <string name="voice_desc">Local transcription with EXTRA_PREFER_OFFLINE and instant anonymized preview.</string>
+    <string name="voice_stop_btn">Stop recording</string>
+    <string name="voice_start_btn">Dictate offline note</string>
+    <string name="voice_preview_header">Anonymized Preview (Score %1$d/100)</string>
+    <string name="voice_apply_btn">Apply to Workspace</string>
+    <string name="voice_err_no_match">No speech recognized. Please try again.</string>
+    <string name="voice_err_offline_pack">Offline voice pack is not installed on this device.</string>
+    <string name="voice_err_permission">Microphone permission missing.</string>
+    <string name="voice_err_permission_denied">Microphone permission denied.</string>
+    <string name="voice_err_unavailable">Speech recognition service unavailable on this device.</string>
+    <string name="voice_err_code">Offline speech recognition error (code %1$d).</string>
+
+    <!-- History & Dictionary -->
+    <string name="history_title">History &amp; Dictionaries</string>
+    <string name="history_search_label">Search by title, #CTX:XXXX, or real value</string>
+    <string name="history_empty_title">No saved sessions</string>
+    <string name="history_empty_search">No results found</string>
+    <string name="history_empty_desc">Persistent sessions are encrypted locally with SQLCipher 4.x and Android Keystore.</string>
+    <string name="history_ram_badge">RAM</string>
+    <string name="history_meta_fmt">%1$s • %2$s • %3$d entries • Score %4$d</string>
+    <string name="history_dict_btn">Dictionary</string>
+    <string name="history_cd_rename">Rename session</string>
+    <string name="history_cd_clone">Clone dictionary</string>
+    <string name="history_cd_delete">Delete session</string>
+    <string name="history_rename_title">Rename session</string>
+    <string name="history_rename_label">Session title</string>
+    <string name="history_dict_title">Dictionary %1$s</string>
+    <string name="history_dict_empty">No entries in this session dictionary.</string>
+    <string name="history_dict_shifted">Shifted date: %1$s</string>
+    <string name="history_dict_cd_edit">Edit entry</string>
+    <string name="history_dict_cd_delete">Delete entry</string>
+    <string name="history_dict_edit_title">Edit %1$s</string>
+    <string name="history_dict_edit_value_label">Real value</string>
+    <string name="history_dict_edit_cat_label">Category:</string>
+
+    <!-- Rules & Local SLM -->
+    <string name="rules_title">Global Rules &amp; Local SLM</string>
+    <string name="rules_slm_title">On-Device SLM Engine (MediaPipe)</string>
+    <string name="rules_slm_cd_refresh">Check local model</string>
+    <string name="rules_slm_active">Active: %1$s (100%% local execution)</string>
+    <string name="rules_slm_fallback">Fallback active: Italian lexical/heuristic NER + Deterministic validators. To enable MediaPipe GenAI copy gemma-2b-it-gpu-int4.bin to:</string>
+    <string name="rules_bw_title">Blacklist (always mask) / Whitelist (always exclude)</string>
+    <string name="rules_blacklist">Blacklist</string>
+    <string name="rules_whitelist">Whitelist</string>
+    <string name="rules_term_label">Term or proper name</string>
+    <string name="rules_blacklist_cat">Blacklist Category:</string>
+    <string name="rules_add_btn">Add Rule</string>
+    <string name="rules_empty">No global rules configured (clean start).</string>
+    <string name="rules_item_blacklist">BLACKLIST • %1$s</string>
+    <string name="rules_item_whitelist">WHITELIST • Always excluded</string>
+    <string name="rules_cd_delete">Remove rule</string>
+    <string name="rules_dateshift_title">Consistent Date Shifting</string>
+    <string name="rules_dateshift_desc">Reversibly shifts dates while preserving time intervals.</string>
+    <string name="rules_dateshift_days_fmt">+%1$d days</string>
+    <string name="rules_custom_cats_title">Active categories in Custom Preset</string>
+
+    <!-- Config & Security -->
+    <string name="config_title">Security &amp; Config</string>
+    <string name="config_section_access">Access &amp; Security</string>
+    <string name="config_change_pin_btn">Change PIN</string>
+    <string name="config_lock_now_btn">Lock now</string>
+    <string name="config_bio_title">Biometric Unlock</string>
+    <string name="config_bio_available">Fingerprint or face</string>
+    <string name="config_bio_unavailable">Not available on this device</string>
+    <string name="config_overlay_title">Floating Overlay Bubble</string>
+    <string name="config_overlay_granted">Floating control over other apps</string>
+    <string name="config_overlay_needed">Requires Android overlay permission</string>
+    <string name="config_section_prefs">Operational Preferences</string>
+    <string name="config_default_preset">Default preset:</string>
+    <string name="config_ctx_default_title">Include #CTX:ID marker by default</string>
+    <string name="config_ctx_default_desc">Appends the short code for automatic session detection during Re-hydration</string>
+    <string name="config_autowipe_label">Clipboard auto-wipe after copy:</string>
+    <string name="config_seconds_fmt">%1$ds</string>
+    <string name="config_ttl_label">Ephemeral Session TTL (RAM):</string>
+    <string name="config_minutes_fmt">%1$dm</string>
+    <string name="config_section_accessibility">Accessibility &amp; Appearance</string>
+    <string name="config_font_scale_label">Font Scale:</string>
+    <string name="config_theme_label">Theme:</string>
+    <string name="config_high_contrast_title">High contrast</string>
+    <string name="config_high_contrast_desc">Increases contrast for text, borders, and category badges</string>
+    <string name="config_extended_badges_title">Extended badge labels</string>
+    <string name="config_extended_badges_desc">Shows full category names inside tag chips</string>
+    <string name="config_reduce_anim_title">Reduce animations</string>
+    <string name="config_reduce_anim_desc">Disables non-essential animated transitions</string>
+    <string name="config_section_backup">Encrypted Backup (.enc), Audit &amp; Wipe</string>
+    <string name="config_backup_desc">Offline backups encrypted with PBKDF2-HMAC-SHA256 and AES-256-GCM.</string>
+    <string name="config_export_enc_btn">Export .enc</string>
+    <string name="config_restore_enc_btn">Restore .enc</string>
+    <string name="config_audit_log_btn">Local Activity Log (%1$d)</string>
+    <string name="config_total_wipe_btn">Wipe All Local Data</string>
+    <string name="config_change_pin_title">Change PIN (6 digits)</string>
+    <string name="config_pin_current">Current PIN</string>
+    <string name="config_pin_new">New PIN (6 digits)</string>
+    <string name="config_pin_confirm">Confirm new PIN</string>
+    <string name="config_pin_err_length">New PIN must be 6 digits.</string>
+    <string name="config_pin_err_mismatch">New PINs do not match.</string>
+    <string name="config_pin_err_wrong">Incorrect current PIN.</string>
+    <string name="config_pin_updated">PIN updated successfully.</string>
+    <string name="config_backup_restore_title">Restore .enc Backup</string>
+    <string name="config_backup_export_title">Encrypt .enc Backup</string>
+    <string name="config_backup_pass_desc">Enter a passphrase (at least 6 characters) to derive the AES-256-GCM key via PBKDF2-HMAC-SHA256.</string>
+    <string name="config_backup_pass_label">Passphrase</string>
+    <string name="config_backup_restored_fmt">Restored %1$d sessions and %2$d rules from encrypted backup.</string>
+    <string name="config_backup_restore_err">Restore error: %1$s</string>
+    <string name="config_backup_exported">Encrypted .enc backup exported successfully.</string>
+    <string name="config_backup_export_err">Backup export error: %1$s</string>
+    <string name="config_audit_title">Local Activity Log</string>
+    <string name="config_audit_empty">No recorded activity (ephemeral RAM sessions never write logs).</string>
+    <string name="config_wipe_title">Confirm Total Wipe</string>
+    <string name="config_wipe_msg">This will permanently erase the SQLCipher database, global rules, Audit Log, PIN, Keystore keys, and clipboard.</string>
+    <string name="config_wipe_confirm_btn">Destroy all</string>
+    <string name="config_section_about">Open Source License &amp; Disclaimer</string>
+    <string name="config_about_license_title">Open Source License: MIT License</string>
+    <string name="config_about_disclaimer_body">PrivacyShield AI is an open-source educational project released under the MIT License, provided \"as is\" without warranty of any kind. The author expressly disclaims all liability for misuse, improper or unlawful usage, or anonymization errors.</string>
+
+    <!-- ShareReceiverActivity -->
+    <string name="share_title">Quick Anonymization</string>
+    <string name="share_score_fmt">%1$s • Score %2$d/100</string>
+    <string name="share_empty_text">No text received.</string>
+    <string name="share_copied_feedback">Copied to clipboard (auto-wipe active %1$ds)</string>
+    <string name="share_chooser_title">Share anonymized text</string>
+    <string name="share_replace_btn">Replace selection</string>
+
+    <!-- FloatingOverlayService -->
+    <string name="overlay_bubble_short">PS</string>
+    <string name="overlay_header">PrivacyShield AI • Offline</string>
+    <string name="overlay_btn_anonymize">Anonymize Clipboard</string>
+    <string name="overlay_btn_rehydrate">Re-hydrate Clipboard</string>
+    <string name="overlay_btn_wipe">Clear Clipboard Now</string>
+    <string name="overlay_btn_close">Close Bubble</string>
+    <string name="overlay_toast_wiped">Clipboard cleared</string>
+    <string name="overlay_toast_empty">Clipboard empty or inaccessible in background</string>
+    <string name="overlay_toast_empty_rehydrate">Clipboard empty or inaccessible</string>
+    <string name="overlay_toast_anonymized">Anonymized (%1$d entities • Score %2$d)</string>
+    <string name="overlay_toast_rehydrated">Restored %1$d values (%2$s)</string>
+    <string name="overlay_toast_no_tags">No compatible tags found in clipboard</string>
+    <string name="overlay_session_prefix">Overlay %1$s</string>
+    <string name="overlay_session_fallback">Session</string>
+
+    <!-- DocumentProcessor & Crypto Errors -->
+    <string name="err_open_file">Unable to open selected file</string>
+    <string name="err_write_txt">Unable to write TXT file</string>
+    <string name="err_write_docx">Unable to write DOCX file</string>
+    <string name="err_write_pdf">Unable to write PDF file</string>
+    <string name="err_export_png">Unable to export redacted PNG</string>
+    <string name="err_export_pdf">Unable to export rasterized PDF</string>
+    <string name="err_backup_dest">Unable to open backup destination</string>
+    <string name="err_backup_read">Unable to read backup file</string>
+    <string name="pdf_footer_page">Page %1$d</string>
+    <string name="pdf_meta_banner">PrivacyShield AI  |  %1$s  |  Offline Local Processing</string>
+
+    <!-- Audit, Clipboard & Share Extras -->
+    <string name="audit_pin_changed">Access PIN updated</string>
+    <string name="audit_anonymize_fmt">Anonymized %1$d entities (Score %2$d/100, %3$s)</string>
+    <string name="audit_session_create_fmt">Created encrypted session \'%1$s\' (%2$s)</string>
+    <string name="audit_session_rename_fmt">Renamed session to \'%1$s\'</string>
+    <string name="audit_session_clone_fmt">Cloned dictionary from %1$s (%2$d entries)</string>
+    <string name="audit_dict_edit_fmt">Updated dictionary entry (%1$s)</string>
+    <string name="audit_dict_delete">Removed an entry from the dictionary</string>
+    <string name="audit_session_delete_fmt">Deleted session \'%1$s\'</string>
+    <string name="audit_rule_add_fmt">Added rule %1$s (%2$s)</string>
+    <string name="audit_rule_delete">Removed global rule</string>
+    <string name="audit_backup_export_fmt">Exported encrypted backup (%1$d sessions, %2$d rules)</string>
+    <string name="audit_backup_restore_fmt">Restored encrypted backup (%1$d sessions, %2$d rules)</string>
+    <string name="session_followup_fmt">%1$s (Follow-up)</string>
+    <string name="clip_label_anonymized">PrivacyShield Anonymized</string>
+    <string name="clip_label_rehydrated">PrivacyShield Re-hydrated</string>
+    <string name="clip_label_overlay">PrivacyShield Overlay</string>
+    <string name="clip_label_share">PrivacyShield Share</string>
+    <string name="share_session_title">Quick Share</string>
+    <string name="export_filename_anonymized_txt">anonymized.txt</string>
+    <string name="export_filename_anonymized_docx">anonymized.docx</string>
+    <string name="export_filename_anonymized_pdf">anonymized.pdf</string>
+    <string name="export_filename_rehydrated_pdf">rehydrated.pdf</string>
+</resources>

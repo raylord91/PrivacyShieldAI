@@ -1,0 +1,6 @@
+{
+  "name": "PrivacyShield AI",
+  "description": "App Android Local-First per anonimizzazione e re-idratazione PII offline con SLM, NER italiano, SQLCipher, OCR redaction e overlay rapido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
